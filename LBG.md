@@ -10,5 +10,3 @@ b. Generate a second vector by adding a perturbation vector `u` to it. Run LBG a
 c. Each of these two vectors is added by `u` to give two more vectors. Run LBG algorithm till convergence.  
 d. Continue in this manner till we reach the desired number of codevectors.  
 
-**REFERENCE**
-1. Introduction to Data Compression (4th ed.), Khalid Sayood, Page 304-315.
